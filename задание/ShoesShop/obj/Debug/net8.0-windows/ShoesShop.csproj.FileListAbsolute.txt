@@ -1,0 +1,7 @@
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop.csproj.AssemblyReference.cache
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop_MarkupCompile.cache
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop.AssemblyInfoInputs.cache
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop.AssemblyInfo.cs
+C:\Users\artem\source\repos\ShoesShop\obj\Debug\net8.0-windows\ShoesShop.csproj.CoreCompileInputs.cache
